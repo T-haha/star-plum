@@ -1,13 +1,39 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="zh-CN" prefix="og: https://ogp.me/ns#">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#030a21">
-  <meta name="description" content="冬至快乐。愿你三冬暖，岁岁皆平安。">
   <title>冬至快乐 · 星河梅影</title>
-  <link rel="icon" href="data:,">
+  <meta name="description" content="愿你三冬暖，岁岁皆平安。">
+  <link rel="canonical" href="https://t-haha.github.io/star-plum/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:title" content="冬至快乐 · 星河梅影">
+  <meta property="og:description" content="愿你三冬暖，岁岁皆平安。">
+  <meta property="og:url" content="https://t-haha.github.io/star-plum/">
+  <meta property="og:image" content="https://t-haha.github.io/star-plum/assets/share-plum.jpg">
+  <meta property="og:image:secure_url" content="https://t-haha.github.io/star-plum/assets/share-plum.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="360">
+  <meta property="og:image:height" content="360">
+  <meta property="og:image:alt" content="星空下，金色流光环绕一树盛放的红梅">
+  <link rel="image_src" href="https://t-haha.github.io/star-plum/assets/share-plum.jpg">
+  <link rel="icon" type="image/jpeg" href="assets/share-plum.jpg">
+  <link rel="apple-touch-icon" href="assets/share-plum.jpg">
   <link rel="stylesheet" href="sky.css">
+  <style>
+    .share-cover {
+      position: absolute;
+      inset: 0;
+      margin: auto;
+      max-width: 100%;
+      max-height: 100%;
+      object-fit: contain;
+      pointer-events: none;
+    }
+  </style>
+  <noscript><style>main { display: none; }</style></noscript>
   <script defer src="assets/three.js"></script>
   <script defer src="sky.js"></script>
   <script defer src="tree.js"></script>
@@ -16,6 +42,9 @@
   <script defer src="particles.js"></script>
 </head>
 <body>
+  <!-- The opaque animation covers this static preview when scripts are enabled. -->
+  <img class="share-cover" src="assets/share-plum.jpg" width="360" height="360"
+       alt="冬至快乐，愿你三冬暖，岁岁皆平安。" fetchpriority="low">
   <main aria-label="冬至祝福，金色星河汇成一树红梅">
     <canvas id="sky" aria-hidden="true"></canvas>
     <canvas id="stars" aria-hidden="true"></canvas>
