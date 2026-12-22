@@ -1,0 +1,21 @@
+@font-face{font-family:Solstice;src:url(assets/brush.ttf) format("truetype");font-display:swap}
+*{box-sizing:border-box}
+html,body{margin:0;overflow:hidden;background:#030a21;-webkit-text-size-adjust:100%}
+main{position:relative;isolation:isolate;height:100vh;height:100dvh;background:radial-gradient(ellipse at 50% 65%,#154778,#051532 60%,#020820)}
+canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+header{position:absolute;top:max(4.7%,env(safe-area-inset-top));left:0;width:100%;text-align:center;pointer-events:none;color:#ffecbf;font-family:Solstice,KaiTi,serif}
+h1,p{margin:0;white-space:nowrap;opacity:0;will-change:transform,opacity}
+h1{font-size:min(13.6vw,11.8vh);line-height:1.17;font-weight:400;letter-spacing:.1em;padding-left:.1em;
+background:linear-gradient(#fffbed 12%,#ffe5aa 47%,#f7b45c 86%);-webkit-background-clip:text;background-clip:text;color:transparent;
+filter:drop-shadow(0 0 3px #ffd6775e) drop-shadow(0 0 16px #ffa64166)}
+p{font-size:min(5.35vw,3.95vh);line-height:1.38;display:flex;align-items:center;justify-content:center;gap:.65em;letter-spacing:.11em;margin-top:1.1vh;color:#ffedce;text-shadow:0 0 9px #ffb86180,0 2px 4px #030d2b}
+p:before,p:after{content:"";width:2.35em;height:1px;background:linear-gradient(90deg,transparent,#eeb96d)}
+p:after{transform:rotate(180deg)}
+@media(max-aspect-ratio:4/5){
+ header{top:max(11%,env(safe-area-inset-top))}
+ h1{font-size:min(16.8vw,10.1vh)}
+ p{font-size:min(5.6vw,3.6vh);margin-top:1.65vh}
+}
+@media(max-aspect-ratio:1/2){header{top:max(14%,env(safe-area-inset-top))}}
+@media(max-height:480px) and (orientation:landscape){p{font-size:4.6vh}}
+
